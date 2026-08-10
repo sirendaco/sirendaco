@@ -1,0 +1,48 @@
+# Beijing Sirenda Trade Co., Ltd.
+# robots.txt for sirendaco.com
+#
+# This file instructs web robots (search engine crawlers) how to crawl your site.
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://sirendaco.com/sitemap.xml
+
+# Disallow crawling of certain files (optional)
+Disallow: /app-ads.txt
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
+
+# Allow important resources
+Allow: /css/style.css
+Allow: /css/animations.css
+Allow: /js/main.js
+Allow: /images/logo.svg
+
+# Common search engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
